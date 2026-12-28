@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tripx Holidays
 
-## Getting Started
+Frontend for Tripx Holidays. Built with Next.js, TypeScript, Tailwind CSS, and shadcn/ui, with a liquid glass visual theme.
 
-First, run the development server:
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Update client details
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Edit `lib/site.ts`:
 
-## Learn More
+- `whatsappNumber` — international format, digits only (example: `9198XXXXXXXX`)
+- `email`, `phoneDisplay`, `address`
 
-To learn more about Next.js, take a look at the following resources:
+Brand copy lives in `lib/i18n/messages/en.ts`, with Arabic and Hindi in `ar.ts` and `hi.ts`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Edit `lib/packages.ts` when the client shares the real package catalog, then update the matching package copy in the language files.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The site defaults to English. Use the language selector in the navbar for العربية and हिन्दी.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The floating WhatsApp button, header button, contact form, and package enquiry links all use the number in `lib/site.ts`.
